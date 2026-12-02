@@ -50,8 +50,8 @@ export default function Footer() {
         </span>
         <span>{config.cityState}</span>
         <span style={{ flexBasis: "100%" }}>
-          Website by{" "}
-          <a href="https://www.leeenterprisesunlimited.com/" target="_blank" rel="noopener">Lee Enterprises Unlimited</a>
+          Built and operated by{" "}
+          <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>Lee Enterprises Unlimited</a>.
         </span>
       </div>
     </footer>
